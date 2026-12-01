@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">@@NAMA_XML@@</string>
-    <color name="ikon_warna">@@WARNA_IKON@@</color>
-</resources>
